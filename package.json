@@ -1,0 +1,52 @@
+{
+    "name": "kanban",
+    "version": "1.0.0",
+    "description": "",
+    "main": "server.js",
+    "scripts": {
+        "start": "./node_modules/.bin/webpack-dev-server",
+        "build": "./node_modules/.bin/webpack"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "css-loader": "^3.1.0",
+        "mini-css-extract-plugin": "^0.8.0",
+        "node-sass": "^4.12.0",
+        "redux-devtools-extension": "^2.13.8",
+        "sass-loader": "^7.1.0",
+        "ts-loader": "^6.0.4",
+        "typescript": "^3.6.4",
+        "webpack": "^4.35.3",
+        "webpack-cli": "^3.3.5",
+        "webpack-dev-server": "^3.7.2"
+    },
+    "dependencies": {
+        "@material-ui/core": "^4.3.1",
+        "@material-ui/icons": "^4.2.1",
+        "@types/axios": "^0.14.0",
+        "@types/immutable": "^3.8.7",
+        "@types/react": "^16.8.23",
+        "@types/react-dnd": "^3.0.2",
+        "@types/react-dnd-html5-backend": "^3.0.2",
+        "@types/react-dom": "^16.8.4",
+        "@types/react-redux": "^7.1.1",
+        "@types/redux": "^3.6.0",
+        "@types/redux-logger": "^3.0.7",
+        "@types/redux-thunk": "^2.1.0",
+        "@types/uuid": "^3.4.5",
+        "axios": "^0.19.0",
+        "express": "^4.17.1",
+        "immutable": "^4.0.0-rc.12",
+        "react": "^16.10.2",
+        "react-dnd": "^9.3.4",
+        "react-dnd-html5-backend": "^9.3.4",
+        "react-dom": "^16.10.2",
+        "react-redux": "^7.1.0",
+        "redux": "^4.0.4",
+        "redux-logger": "^3.0.6",
+        "redux-thunk": "^2.3.0",
+        "uuid": "^3.3.2"
+    }
+}
