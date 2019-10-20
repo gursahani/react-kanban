@@ -3,25 +3,24 @@
     "version": "1.0.0",
     "description": "",
     "main": "server.js",
-    "scripts": {
-        "start": "./node_modules/.bin/webpack-dev-server",
-        "build": "./node_modules/.bin/webpack"
-    },
+    "engines": {
+    "node": ">=8.0.0"
+  },
+  "scripts": {
+    "prepare": "npm run gcp-build",
+    "pretest": "npm run gcp-build",
+    "test": "repo-tools test app -- index.js",
+    "posttest": "npm run lint",
+    "lint": "tslint -p .",
+    "build": "./node_modules/.bin/webpack",
+    "prestart": "./node_modules/.bin/webpack --mode=development",
+    "start": "./node_modules/.bin/webpack-dev-server",
+    "gcp-build": "tsc -p .",
+    "deploy": "gcloud app deploy"
+  },
     "keywords": [],
     "author": "",
     "license": "ISC",
-    "devDependencies": {
-        "css-loader": "^3.1.0",
-        "mini-css-extract-plugin": "^0.8.0",
-        "node-sass": "^4.12.0",
-        "redux-devtools-extension": "^2.13.8",
-        "sass-loader": "^7.1.0",
-        "ts-loader": "^6.0.4",
-        "typescript": "^3.6.4",
-        "webpack": "^4.35.3",
-        "webpack-cli": "^3.3.5",
-        "webpack-dev-server": "^3.7.2"
-    },
     "dependencies": {
         "@material-ui/core": "^4.3.1",
         "@material-ui/icons": "^4.2.1",
@@ -47,6 +46,16 @@
         "redux": "^4.0.4",
         "redux-logger": "^3.0.6",
         "redux-thunk": "^2.3.0",
-        "uuid": "^3.3.2"
+        "uuid": "^3.3.2",
+        "css-loader": "^3.1.0",
+        "mini-css-extract-plugin": "^0.8.0",
+        "node-sass": "^4.12.0",
+        "redux-devtools-extension": "^2.13.8",
+        "sass-loader": "^7.1.0",
+        "ts-loader": "^6.0.4",
+        "typescript": "^3.6.4",
+        "webpack": "^4.35.3",
+        "webpack-cli": "^3.3.5",
+        "webpack-dev-server": "^3.7.2"
     }
 }

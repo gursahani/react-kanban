@@ -6,7 +6,7 @@ function createInitialState(): Immutable.List<Card> {
     const cards: Array<ICard> = [
         {
             id: "card1",
-            title: "React React Book",
+            title: "Read React Book",
             description: "I should finish this book before class",
             status: "in-progress"
         },
