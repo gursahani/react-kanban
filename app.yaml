@@ -1,2 +1,10 @@
 service: kanban
-runtime: nodejs10
+runtime: python27
+api_version: 1
+threadsafe: true
+handlers:
+  - url: /
+    static_files: index.html
+    upload: index.html
+  - url: /dist
+    static_dir: dist/

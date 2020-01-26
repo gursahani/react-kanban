@@ -4,11 +4,13 @@
     "description": "",
     "main": "server.js",
     "engines": {
-    "node": ">=8.0.0"
-  },
-  "scripts": {
-    "start": "./node_modules/.bin/webpack-dev-server"
-  },
+        "node": ">=8.0.0"
+    },
+    "scripts": {
+        "bundle": "webpack --config webpack.config.js",
+        "prestart": "npm run bundle",
+        "start": "./node_modules/.bin/webpack-dev-server"
+    },
     "keywords": [],
     "author": "",
     "license": "ISC",
