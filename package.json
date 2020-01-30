@@ -7,9 +7,7 @@
         "node": ">=8.0.0"
     },
     "scripts": {
-        "bundle": "webpack --config webpack.config.js",
-        "prestart": "npm run bundle",
-        "start": "./node_modules/.bin/webpack-dev-server"
+            "start": "./node_modules/.bin/webpack-dev-server"
     },
     "keywords": [],
     "author": "",
