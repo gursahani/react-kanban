@@ -2,7 +2,7 @@
 
 Click this image to view live app.
 
-[![alt text](./reactkanban.png "React Kanban App")](https://kanban-dot-codingisfun.appspot.com)
+[![alt text](./reactkanban.png "React Kanban App")](http://bit.ly/react-kanban)
 
 #### Running the project
 
